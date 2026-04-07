@@ -1,0 +1,34 @@
+{
+  "name": "gitprune-cli",
+  "version": "1.0.0",
+  "description": "Clean up local Git branches that have been merged or deleted on remote",
+  "main": "./dist/index.js",
+  "bin": {
+    "gitprune": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "branch",
+    "prune",
+    "clean",
+    "cli",
+    "devtools"
+  ],
+  "author": "Kurai-D",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
